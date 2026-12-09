@@ -12,11 +12,12 @@ AI Infrastructure Automation Intern @ **YTL AI Cloud** 🇲🇾
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zhengyu-tan/)
 [![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/zheng-yu-tan.4540be84)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/playlist?list=PLFcEUJIp2Sdg)
+[![Portfolio](https://img.shields.io/badge/Portfolio-24292E?style=for-the-badge&logo=github&logoColor=white)](https://zhengyu89.github.io/Personal-Portfolio/)
 
 - **LinkedIn:** Professional experience and technical sharing
 - **Credly:** Verified professional certifications
 - **YouTube:** Let's Go CKA — Kubernetes educational series
-- **Personal Portfolio:** Coming soon
+- **Personal Portfolio:** [Projects, experience and achievements](https://zhengyu89.github.io/Personal-Portfolio/)
 
 ---
 
