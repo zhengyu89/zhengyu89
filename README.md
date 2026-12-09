@@ -1,10 +1,22 @@
-[![MasterHead](https://storage.googleapis.com/replit/images/1686628398900_9650e8f289c3333cdff29f8d00a77e06.gif)](https://rishavchanda.io)
 
-# Hi, I'm Ivan Tan Zheng Yu
+![MasterHead](https://storage.googleapis.com/replit/images/1686628398900_9650e8f289c3333cdff29f8d00a77e06.gif)
 
-**Kubernetes · Cloud Infrastructure · Platform Engineering**
+# Hi, I'm Ivan Tan Zheng Yu 👋
+
+**Kubernetes · AI Infrastructure · Platform Engineering**
 
 AI Infrastructure Automation Intern @ **YTL AI Cloud** 🇲🇾
+
+### Find Me Online
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zhengyu-tan/)
+[![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/zheng-yu-tan.4540be84)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/playlist?list=PLFcEUJIp2Sdg)
+
+- **LinkedIn:** Professional experience and technical sharing
+- **Credly:** Verified professional certifications
+- **YouTube:** Let's Go CKA — Kubernetes educational series
+- **Personal Portfolio:** Coming soon
 
 ---
 
@@ -12,7 +24,9 @@ AI Infrastructure Automation Intern @ **YTL AI Cloud** 🇲🇾
 
 I work on **cloud-native infrastructure, automation, and observability**, with a background in AI engineering.
 
-I enjoy building reliable systems, troubleshooting complex infrastructure, and exploring Kubernetes technologies.
+I can build **AI infrastructure from the ground up from bare-metal node provisioning and Linux administration to Kubernetes orchestration and production-ready AI token factories.**
+
+My technical focus includes **AI Infrastructure, Kubernetes Networking, Platform Engineering, and LLM Inference Systems**.
 
 ### Technical Stack
 
@@ -26,3 +40,13 @@ I enjoy building reliable systems, troubleshooting complex infrastructure, and e
 
 - Certified Kubernetes Administrator (CKA)
 - AWS Certified Machine Learning Engineer – Associate
+
+[View my professional certifications on Credly](https://www.credly.com/users/zheng-yu-tan.4540be84)
+
+### Technical Content
+
+**Let's Go CKA — Kubernetes Educational Series**
+
+A topic-based educational series covering Kubernetes fundamentals, practical demonstrations, and CKA preparation.
+
+[Watch the full series on YouTube](https://youtube.com/playlist?list=PLFcEUJIp2Sdg)
